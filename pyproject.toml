@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bouncer"
+version = "0.1.0"
+description = "Queue heavy jobs so they don't overload your computer."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+
+[project.scripts]
+bouncer = "bouncer:main"
+
+[tool.setuptools]
+py-modules = ["bouncer"]
