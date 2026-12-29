@@ -9,9 +9,10 @@ description = "Queue heavy jobs so they don't overload your computer."
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.9"
+dependencies = ["psutil>=5.9"]
 
 [project.scripts]
 bouncer = "bouncer:main"
 
 [tool.setuptools]
-py-modules = ["bouncer"]
+py-modules = ["bouncer", "bouncer_queue", "bouncer_history"]

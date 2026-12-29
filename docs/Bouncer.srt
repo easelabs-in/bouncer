@@ -1,0 +1,155 @@
+1
+00:00:00,000 --> 00:00:01,360
+You start a build.
+
+2
+00:00:01,360 --> 00:00:03,430
+One coding agent runs your tests.
+
+3
+00:00:03,430 --> 00:00:05,710
+Another starts installing dependencies.
+
+4
+00:00:05,710 --> 00:00:07,440
+Then you switch to your editor,
+
+5
+00:00:07,440 --> 00:00:08,490
+type a line of code,
+
+6
+00:00:08,490 --> 00:00:10,660
+and wait for the letters to catch up.
+
+7
+00:00:10,660 --> 00:00:13,280
+Each job can start its own team of workers.
+
+8
+00:00:13,280 --> 00:00:16,050
+They all compete for the same processor and memory.
+
+9
+00:00:16,050 --> 00:00:18,930
+And none of them knows what the others are about to do.
+
+10
+00:00:18,930 --> 00:00:20,900
+That's where Bouncer comes in.
+
+11
+00:00:20,900 --> 00:00:23,340
+Put the word Bouncer before each command.
+
+12
+00:00:23,340 --> 00:00:26,600
+Now your terminal and your agents share one queue.
+
+13
+00:00:26,600 --> 00:00:29,480
+On this laptop, Bouncer sees twelve logical cores
+
+14
+00:00:29,480 --> 00:00:31,650
+and sixteen gigabytes of memory.
+
+15
+00:00:31,650 --> 00:00:33,410
+It lets two jobs start.
+
+16
+00:00:33,410 --> 00:00:34,970
+The third goes to sleep.
+
+17
+00:00:34,970 --> 00:00:37,720
+When a job finishes, the next one wakes up.
+
+18
+00:00:37,720 --> 00:00:40,110
+But a free slot is only half the story.
+
+19
+00:00:40,110 --> 00:00:42,620
+Say the laptop has eight gigabytes available.
+
+20
+00:00:42,620 --> 00:00:43,980
+The build is using one,
+
+21
+00:00:43,980 --> 00:00:46,330
+and Bouncer expects it to reach six.
+
+22
+00:00:46,330 --> 00:00:49,320
+So it sets aside five more in its calculations.
+
+23
+00:00:49,320 --> 00:00:50,600
+That leaves three.
+
+24
+00:00:50,600 --> 00:00:52,680
+If the next job would eat into the memory
+
+25
+00:00:52,680 --> 00:00:54,040
+set aside for your other apps,
+
+26
+00:00:54,040 --> 00:00:56,190
+it keeps its place and waits.
+
+27
+00:00:56,190 --> 00:00:59,370
+Once there's room, the job starts at a lower priority.
+
+28
+00:00:59,370 --> 00:01:02,600
+That gives your editor a better chance to respond while you type.
+
+29
+00:01:02,600 --> 00:01:04,020
+With each run, Bouncer learns
+
+30
+00:01:04,020 --> 00:01:06,470
+how much memory similar jobs use,
+
+31
+00:01:06,470 --> 00:01:08,120
+how hard they work the processor,
+
+32
+00:01:08,120 --> 00:01:09,720
+and how long they take.
+
+33
+00:01:09,720 --> 00:01:12,150
+That history stays on your computer.
+
+34
+00:01:12,150 --> 00:01:13,680
+Your build keeps moving.
+
+35
+00:01:13,680 --> 00:01:15,190
+Your tests get their turn.
+
+36
+00:01:15,190 --> 00:01:17,300
+And you can keep writing code.
+
+37
+00:01:17,300 --> 00:01:18,820
+This is Bouncer.
+
+38
+00:01:18,820 --> 00:01:20,460
+Built by EaseLabs.
+
+39
+00:01:20,460 --> 00:01:21,520
+Thanks for watching.

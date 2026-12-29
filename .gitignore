@@ -1,3 +1,6 @@
 __pycache__/
 *.egg-info/
 build/
+
+# Private release planning
+/roadmap.md

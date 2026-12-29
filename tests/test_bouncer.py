@@ -9,7 +9,7 @@ class Bouncer(unittest.TestCase):
         self.addCleanup(home.cleanup)
         self.env = {k: v for k, v in os.environ.items() if not k.startswith("BOUNCER_")}
         self.env.update(HOME=home.name, USERPROFILE=home.name,
-                        BOUNCER_SLOTS="1", BOUNCER_MIN_MB="1", BOUNCER_WAIT="1")
+                        BOUNCER_SLOTS="1", BOUNCER_MIN_MB="1", BOUNCER_PEAK_MB="0", BOUNCER_WAIT="1")
 
     def run_it(self, *args, **env):
         return subprocess.run([PY, SCRIPT, *args], env={**self.env, **env},
